@@ -30,5 +30,5 @@ class MyModule(nn.Module):
 
 
 [Reference]  
-
+https://pytorch.org/docs/stable/nn.html  
 https://discuss.pytorch.org/t/when-should-i-use-nn-modulelist-and-when-should-i-use-nn-sequential/5463/3
