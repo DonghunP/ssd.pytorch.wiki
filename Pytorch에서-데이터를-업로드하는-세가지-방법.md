@@ -44,4 +44,6 @@ data_loader = DataLoader(root=train_dataset,
                          num_workers=args.nTreads)
 ```
   
+[Refer]  
+https://pytorch.org/docs/stable/torchvision/datasets.html#imagefolder  
 -끝-
