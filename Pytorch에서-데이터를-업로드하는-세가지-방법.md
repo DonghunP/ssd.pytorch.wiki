@@ -1,6 +1,6 @@
 Pytorch에서 데이터를 업로드하는 방법에는 세가지가 있다.  
   
-1. 아래 코드 처럼 `Dataset`을 상속받는 새로운 custom 클래스를 정의하거나
+1. 아래 코드 처럼 `Dataset`을 상속받는 새로운 custom 데이터셋 클래스를 정의하거나
 ```python
 from torch.utils.data import Dataset
 from torchvision.transforms import ToTensor 
