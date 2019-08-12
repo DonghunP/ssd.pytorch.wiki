@@ -37,7 +37,7 @@ train_dataset = ImageFolder(train_dir, transform=ToTensor())
 ```
   
 
-하지만 위의 3가지 방식에서 나온 `train_dataset`객체는 모두 `torch.utils.data.Dataset`의 서브 클래스로 부터 생성된 점은 동일하며 아래의 DataLoader에 모두 인수로 들어갈 수 있다.
+하지만 위의 3가지 방식에서 공통적으로 등장한 `train_dataset`객체는 모두 `torch.utils.data.Dataset`의 서브 클래스로 부터 생성된 점은 동일하며 아래의 DataLoader에 모두 인수로 들어갈 수 있다.
 ```python
 from torch.utils.data import DataLoader
 data_loader = DataLoader(root=train_dataset, 
