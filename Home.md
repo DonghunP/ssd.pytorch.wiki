@@ -3,4 +3,4 @@
 2. [nn.Sequential](https://github.com/DonghunP/ssd.pytorch/wiki/nn.Sequential)
   
 **Miscellaneous**  
-[What is nn.ModuleList?](https://github.com/DonghunP/ssd.pytorch/wiki/What-is-'nn.ModuleList'-%3F)
+* [What is nn.ModuleList?](https://github.com/DonghunP/ssd.pytorch/wiki/What-is-'nn.ModuleList'-%3F)
