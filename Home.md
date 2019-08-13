@@ -4,3 +4,4 @@
   
 **Miscellaneous**  
 * [What is nn.ModuleList?](https://github.com/DonghunP/ssd.pytorch/wiki/What-is-'nn.ModuleList'-%3F)
+* [How to adjust learning rate](https://github.com/DonghunP/ssd.pytorch/wiki/How-to-adjust-Learning-Rate%3F)
