@@ -1,1 +1,2 @@
-Welcome to the ssd.pytorch wiki!
+**Essential of pytorch**
+1. 
