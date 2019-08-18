@@ -21,7 +21,27 @@ class MyModule(nn.Module):
             x = self.linears[i // 2](x) + l(x)
         return x
 ```
+```python
+class L2Norm(nn.Module):
+    def __init__(self,n_channels, scale):
+        super(L2Norm,self).__init__()
+        self.n_channels = n_channels
+        self.gamma = scale or None
+        self.eps = 1e-10
+        self.weight = nn.Parameter(torch.Tensor(self.n_channels))
+        self.reset_parameters()
 
+    def reset_parameters(self):
+        init.constant_(self.weight,self.gamma)
+
+    def forward(self, x):
+        norm = x.pow(2).sum(dim=1, keepdim=True).sqrt()+self.eps
+        #x /= norm
+        x = torch.div(x,norm)
+        out = self.weight.unsqueeze(0).unsqueeze(2).unsqueeze(3).expand_as(x) * x
+        return out
+```
+  
 [TODO]  
 `nn.ModuleDict`  
 
@@ -33,3 +53,4 @@ class MyModule(nn.Module):
 [Reference]  
 https://pytorch.org/docs/stable/nn.html  
 https://discuss.pytorch.org/t/when-should-i-use-nn-modulelist-and-when-should-i-use-nn-sequential/5463/3
+https://github.com/amdegroot/ssd.pytorch/blob/master/layers/modules/l2norm.py
