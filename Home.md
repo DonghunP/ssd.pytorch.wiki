@@ -9,4 +9,5 @@
 
 ---
 * [마크다운 이미지 첨부 방법](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
+* [마크다운 이미지 첨부 방법2](https://help.github.com/en/articles/editing-wiki-content#adding-images)  
 * [마크다운 수식 첨부 방법](https://www.codecogs.com/latex/eqneditor.php)
